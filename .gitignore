@@ -1,0 +1,125 @@
+# ===================================
+# Unity Generated Files
+# ===================================
+
+# Временные файлы Unity
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ibrary/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Автогенерируемые файлы
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ===================================
+# Visual Studio / Rider
+# ===================================
+
+# Visual Studio cache/options directory
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# ===================================
+# OS Generated Files
+# ===================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ===================================
+# Unity Settings (локальные)
+# ===================================
+
+# Пользовательские настройки (НЕ коммитить)
+/[Uu]serSettings/
+
+# Локальные настройки проекта
+/[Pp]rojectSettings/Packages/
+/[Pp]rojectSettings/ProjectVersion.txt
+/[Pp]rojectSettings/UnityConnectSettings.asset
+
+# ===================================
+# Package Manager
+# ===================================
+
+# Локальный кеш пакетов
+/[Pp]ackages/packages-lock.json
+
+# ===================================
+# Специфичные для проекта
+# ===================================
+
+# Analytics
+/[Aa]ssets/StreamingAssets/aa/
+/[Aa]ssets/StreamingAssets/aa.meta
+
+# Crashlytics (если используется)
+/[Aa]ssets/Plugins/Android/FirebaseCrashlytics/
+crashlytics-build.properties
+
+# ===================================
+# Секретные данные (ВАЖНО!)
+# ===================================
+
+# API ключи и конфиги
+**/api-keys.json
+**/google-services.json
+**/GoogleService-Info.plist
+**/*-key.json
+**/*-key.p12
+**/*-keystore.jks
+**/*.keystore
+
+# Unity Cloud Build
+/cloudbuild-manifest.json
