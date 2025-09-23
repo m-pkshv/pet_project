@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: Example_yeti_extreme_blizzard_01
+  m_EditorClassIdentifier: Assembly-CSharp:MonsterRunner.LevelGeneration:LevelChunk
+  chunkId: yeti_extreme_blizzard_01
+  difficulty: 4
+  worldTheme: YetiHeights
+  chunkLength: 400
+  platforms:
+  - position: {x: 0, y: 0}
+    size: {x: 4, y: 1}
+    platformType: ice
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 8, y: 2}
+    size: {x: 2, y: 1}
+    platformType: ice
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 14, y: 1}
+    size: {x: 2, y: 1}
+    platformType: moving
+    isMoving: 1
+    movementPattern: {x: 3, y: 2}
+  - position: {x: 20, y: 3}
+    size: {x: 2, y: 1}
+    platformType: ice
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 26, y: 0}
+    size: {x: 3, y: 1}
+    platformType: breakable
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 33, y: 2}
+    size: {x: 2, y: 1}
+    platformType: moving
+    isMoving: 1
+    movementPattern: {x: 0, y: 4}
+  - position: {x: 39, y: 1}
+    size: {x: 2, y: 1}
+    platformType: ice
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 45, y: 3}
+    size: {x: 3, y: 1}
+    platformType: moving
+    isMoving: 1
+    movementPattern: {x: 5, y: 0}
+  - position: {x: 52, y: 0}
+    size: {x: 4, y: 1}
+    platformType: ice
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 60, y: 2}
+    size: {x: 3, y: 1}
+    platformType: breakable
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  - position: {x: 68, y: 1}
+    size: {x: 8, y: 1}
+    platformType: solid
+    isMoving: 0
+    movementPattern: {x: 0, y: 0}
+  enemySpawns:
+  - position: {x: 6, y: 1}
+    enemyType: icezombie
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 12, y: 3}
+    enemyType: yetiSmall
+    isPatrolling: 1
+    patrolDistance: 2
+  - position: {x: 18, y: 4}
+    enemyType: icebat
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 24, y: 2}
+    enemyType: frostArcher
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 31, y: 1}
+    enemyType: iceSpitter
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 37, y: 3}
+    enemyType: icebat
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 43, y: 4}
+    enemyType: frostMage
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 50, y: 2}
+    enemyType: yetiLarge
+    isPatrolling: 1
+    patrolDistance: 5
+  - position: {x: 58, y: 3}
+    enemyType: iceElemental
+    isPatrolling: 0
+    patrolDistance: 0
+  - position: {x: 65, y: 2}
+    enemyType: blizzardSpirit
+    isPatrolling: 0
+    patrolDistance: 0
+  coinPositions:
+  - {x: 6, y: 3}
+  - {x: 12, y: 4}
+  - {x: 18, y: 5}
+  - {x: 24, y: 1}
+  - {x: 35, y: 5}
+  - {x: 41, y: 2}
+  - {x: 48, y: 4}
+  - {x: 62, y: 4}
+  - {x: 72, y: 3}
+  powerUpPositions:
+  - {x: 15, y: 2}
+  - {x: 54, y: 1}
+  - {x: 70, y: 2}
+  validConnections: 0100000003000000
+  validPreviousConnections: 0100000003000000
+  minDistanceToUse: 2000
+  maxDistanceToUse: 3.4028235e+38
+  weight: 0.3
+  requiresSpecialUnlock: 0
